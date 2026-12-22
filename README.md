@@ -21,7 +21,7 @@ Benchmark compares **AeroCore v2** against an **Ablation** configuration (safety
 | **`-30%` Motor Fault Peak Tilt** | **28.36°** | 25.83° | 70.62° |
 | **`80 ms` Motor Lag + `15 ms` Delay** | **31.06° (Survived)** | 62.32° (Crashed) | 62.68° (Survived) |
 
-![AeroCore GNC v2 vs Cascaded PID Benchmark](assets/aerocore_linkedin_benchmark.png)
+![AeroCore GNC v2 vs Cascaded PID Benchmark](aerocore_linkedin_benchmark.png)
 
 ## What Is Included
 
